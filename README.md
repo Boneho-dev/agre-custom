@@ -1,142 +1,35 @@
-# AGRE Custom
+# 🦁 AGRE Custom - Luxury Kids E-commerce
 
-> **E-commerce de Luxe pour Enfants** - Une expérience d'achat haut de gamme, élégante et moderne.
+> **Démo Live :** [https://agre-custom-production.up.railway.app](https://agre-custom-production.up.railway.app)
 
-![AGRE Custom](https://img.shields.io/badge/AGRE-Custom-gold?style=for-the-badge&logo=crown&logoColor=D4AF37&color=1A1A1A)
-![PHP](https://img.shields.io/badge/PHP-8.0+-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-8.0-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.0-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+**AGRE Custom** est une plateforme e-commerce de prestige dédiée à la mode enfantine. Ce projet démontre une maîtrise de l'architecture Fullstack couplée à une optimisation par Intelligence Artificielle.
 
 ---
 
-## À propos du projet
-
-**AGRE Custom** est une plateforme e-commerce complète dédiée aux vêtements de luxe pour enfants. Conçue avec une approche "mobile-first" et une esthétique raffinée, elle offre :
-
-- **Catalogue produit** avec catégories (Manteaux, Accessoires, Écharpes)
-- **Panier d'achat** dynamique avec sessions PHP
-- **Processus de checkout** sécurisé et fluide
-- **Dashboard Admin** pour la gestion des commandes
-- **Design responsive** 100% adapté mobile
-
-### Identité visuelle
-
-- **Couleur principale** : Or `#D4AF37` (Luxury Gold)
-- **Palette** : Noir Charbon `#1A1A1A`, Crème `#F9F7F2`, Beige `#E8E0D5`
-- **Style** : Coins arrondis (`rounded-3xl`), ombres douces, typographie élégante
+## ⚡ AI-Enhanced Workflow (Expertise IA)
+Ce projet n'a pas seulement été codé, il a été **optimisé par IA**. J'utilise l'IA comme un levier de performance pour :
+* **Refactoring Intelligent :** Optimisation des structures de boucles et de la gestion des sessions PHP.
+* **Sécurité Avancée :** Audit de code assisté par IA pour prévenir les injections SQL et failles XSS.
+* **Productivité :** Accélération du cycle de développement via la génération de composants Tailwind complexes.
 
 ---
 
-## Stack Technique
+## 🛠 Stack Technique
 
-| Couche              | Technologie                         |
-| ------------------- | ----------------------------------- |
-| **Backend**         | PHP 8.0+ (Procédural avec includes) |
-| **Base de données** | MySQL 8.0 avec PDO                  |
-| **Frontend**        | TailwindCSS 3.0 + Font Awesome      |
-| **Session**         | PHP Native Sessions                 |
-| **Déploiement**     | InfinityFree / XAMPP                |
+| Couche | Technologie |
+| :--- | :--- |
+| **Backend** | PHP 8.2+ (Architecture modulaire) |
+| **Database** | MySQL 8.0 (Requêtes préparées PDO) |
+| **Frontend** | TailwindCSS 3.4 (Design System Custom) |
+| **Déploiement** | **Railway (PaaS)** avec Pipeline CI/CD |
+| **Workflow** | GitHub Actions & AI Code Review |
 
-### 📁 Architecture
+---
 
-```
+## 📁 Architecture du Projet
+```text
 agre-custom/
-├── 📄 index.php          # Page d'accueil + catalogue
-├── 🛒 cart.php           # Panier d'achat
-├── 💳 checkout.php       # Formulaire de commande
-├── ✅ success.php        # Confirmation commande
-├── 📊 admin_orders.php   # Dashboard admin
-├── 🔧 includes/
-│   ├── header.php        # En-tête commun
-│   ├── footer.php        # Pied de page
-│   ├── cart_logic.php    # Logique panier (sessions)
-│   └── db.php            # Connexion PDO MySQL
-└── 🎨 assets/
-    ├── css/              # Styles custom
-    ├── js/               # Scripts JS
-    └── img_2/            # Images produits
-```
-
----
-
-## Installation locale (XAMPP)
-
-### Prérequis
-
-- XAMPP avec PHP 8.0+ et MySQL
-- Navigateur moderne
-
-### Étapes
-
-1. **Cloner le projet** dans `C:\xampp\htdocs\` :
-
-```bash
-cd C:\xampp\htdocs\
-git clone https://github.com/votre-username/agre-custom.git
-```
-
-2. **Créer la base de données** :
-
-```sql
-CREATE DATABASE agre_custom;
-```
-
-3. **Importer les tables** (fichier SQL à créer selon vos besoins) :
-
-```sql
--- Tables requises : orders, order_items
-```
-
-4. **Accéder au site** :
-
-```
-http://localhost/agre-custom/
-```
-
----
-
-## 🌐 Déploiement
-
-Le projet est déployé sur une architecture LAMP (Linux, Apache, MySQL, PHP).
-
-- **Environnement** : Production
-- **Gestion de base de données** : Serveur MySQL distant avec accès sécurisé via PDO
-- **Transfert** : Déploiement via protocole FTP sécurisé
-
----
-
-## Développeur
-
-**NIONDJUI BONEHO ANGE-KEVIN AGRE**
-
-- 🎓 Développeur Full Stack
-- 🏢 Fondateur AGRE Custom & AGRE AGENCY
-- 📧 Contact : agrekevin09@gmail.com
-- 🔗 LinkedIn : [Ange-Kevin Agre](https://www.linkedin.com/in/ange-kevin-agre/)
-
----
-
-## 📝 Fonctionnalités Clés
-
-| Fonctionnalité         | Description                                |
-| ---------------------- | ------------------------------------------ |
-| 🔐 **Sessions PHP**    | Panier persistant entre les pages          |
-| 💾 **Base de données** | Stockage des commandes et clients          |
-| 📱 **Responsive**      | Parfait sur mobile, tablette, desktop      |
-| ⚡ **AJAX**            | Ajout au panier sans rechargement          |
-| 🎊 **Animations**      | Confettis, transitions élégantes           |
-| 🛡️ **Sécurité**        | Requêtes préparées PDO, validation données |
-
----
-
-## 📄 License
-
-© 2026 **NIONDJUI BONEHO ANGE-KEVIN AGRE** - Tous droits réservés.
-
-Projet développé dans le cadre de **AGRE AGENCY**.
-
----
-
-<p align="center">
-  <strong style="color: #D4AF37;">✨ Luxe, Élégance, Modernité ✨</strong>
-</p>
+├── 📄 index.php          # Hub dynamique & Catalogue
+├── 📊 admin_orders.php   # Dashboard de gestion propriétaire
+├── 🔧 includes/          # Logique métier & Connexion DB
+└── 🎨 assets/            # Design System (Tailwind/JS)
