@@ -1,4 +1,4 @@
-# 🦁 AGRE Custom - Luxury Kids E-commerce
+#  AGRE Custom - Luxury Kids E-commerce
 
 > **Démo Live :** [https://agre-custom-production.up.railway.app](https://agre-custom-production.up.railway.app)
 
@@ -6,7 +6,7 @@
 
 ---
 
-## ⚡ AI-Enhanced Workflow (Expertise IA)
+##  AI-Enhanced Workflow (Expertise IA)
 Ce projet n'a pas seulement été codé, il a été **optimisé par IA**. J'utilise l'IA comme un levier de performance pour :
 * **Refactoring Intelligent :** Optimisation des structures de boucles et de la gestion des sessions PHP.
 * **Sécurité Avancée :** Audit de code assisté par IA pour prévenir les injections SQL et failles XSS.
@@ -29,10 +29,10 @@ Ce projet n'a pas seulement été codé, il a été **optimisé par IA**. J'util
 ## 📁 Architecture du Projet
 ```text
 agre-custom/
-├── 📄 index.php          # Hub dynamique & Catalogue
-├── 📊 admin_orders.php   # Dashboard de gestion propriétaire
-├── 🔧 includes/          # Logique métier & Connexion DB
-└── 🎨 assets/            # Design System (Tailwind/JS)
+├──  index.php          # Hub dynamique & Catalogue
+├──  admin_orders.php   # Dashboard de gestion propriétaire
+├──  includes/          # Logique métier & Connexion DB
+└──  assets/            # Design System (Tailwind/JS)
 
 Développeur
 Ange-Kevin Agre Développeur Fullstack & Expert en Intégration IA
