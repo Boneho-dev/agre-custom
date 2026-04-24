@@ -33,3 +33,6 @@ agre-custom/
 ├── 📊 admin_orders.php   # Dashboard de gestion propriétaire
 ├── 🔧 includes/          # Logique métier & Connexion DB
 └── 🎨 assets/            # Design System (Tailwind/JS)
+
+Développeur
+Ange-Kevin Agre Développeur Fullstack & Expert en Intégration IA
