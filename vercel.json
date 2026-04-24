@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "name": "agre-custom",
+  "builds": [
+    {
+      "src": "*.php",
+      "use": "vercel-php@0.6.1"
+    },
+    {
+      "src": "includes/*.php",
+      "use": "vercel-php@0.6.1"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/assets/(.*)",
+      "dest": "/assets/$1",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "src": "/(.*)\\.(php|html|css|js|png|jpg|jpeg|gif|svg|ico|ttf|woff|woff2)$",
+      "dest": "/$1.$2"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/$1.php"
+    }
+  ],
+  "env": {
+    "PHP_VERSION": "8.2"
+  }
+}

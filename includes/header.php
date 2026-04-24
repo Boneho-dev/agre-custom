@@ -5,6 +5,9 @@ if (session_status() === PHP_SESSION_NONE) {
 // Configuration du site
 $siteName = "AGRE Custom";
 $siteTagline = "Vêtements de luxe pour enfants";
+
+// URL du site depuis les variables d'environnement ou défaut
+$siteUrl = $_ENV['SITE_URL'] ?? getenv('SITE_URL') ?? 'http://localhost';
 ?>
 <!DOCTYPE html>
 <html lang="fr">
@@ -13,17 +16,24 @@ $siteTagline = "Vêtements de luxe pour enfants";
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title><?php echo $siteName; ?> - <?php echo $siteTagline; ?></title>
+
   <link rel="shortcut icon" href="assets/img_2/Logo_png_fond.png" type="image/png" />
 
-  <!-- Tailwind CSS CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="<?php echo $siteUrl; ?>/">
+  <meta property="og:title" content="AGRE Custom - Vêtements de Luxe pour Enfants">
+  <meta property="og:description" content="Découvrez notre Collection Hiver 2026 : manteaux, accessoires et écharpes premium pour vos petits aventuriers. Livraison gratuite à Angers !">
+  <meta property="og:image" content="https://i.ibb.co/BK57Pz2k/Logo-png-fond.png">
 
-  <!-- Font Awesome -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AGRE Custom">
+  <meta name="twitter:description" content="Hiver magique pour vos petits aventuriers.">
+  <meta name="twitter:image" content="https://i.ibb.co/BK57Pz2k/Logo-png-fond.png">
+
+  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
     integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
     crossorigin="anonymous" referrerpolicy="no-referrer" />
-
-  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet" />
 
   <script>
@@ -53,27 +63,27 @@ $siteTagline = "Vêtements de luxe pour enfants";
   <style>
     @font-face {
       font-family: 'Futura';
-      src: url('/agre-custom/assets/font/Futura.ttf');
+      src: url('assets/font/Futura.ttf');
     }
 
     @font-face {
       font-family: 'dosis';
-      src: url('/agre-custom/assets/font/dosis.ttf');
+      src: url('assets/font/dosis.ttf');
     }
 
     @font-face {
       font-family: 'nunito-local';
-      src: url('/agre-custom/assets/font/nunito.ttf');
+      src: url('assets/font/nunito.ttf');
     }
 
     @font-face {
       font-family: 'open sans';
-      src: url('/agre-custom/assets/font/opensans.ttf');
+      src: url('assets/font/opensans.ttf');
     }
 
     @font-face {
       font-family: 'roboto-local';
-      src: url('/agre-custom/assets/font/roboto.ttf');
+      src: url('assets/font/roboto.ttf');
     }
 
     html {
