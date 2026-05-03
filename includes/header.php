@@ -7,7 +7,7 @@ $siteName = "AGRE Custom";
 $siteTagline = "Vêtements de luxe pour enfants";
 
 // URL du site depuis les variables d'environnement ou défaut
-$siteUrl = $_ENV['SITE_URL'] ?? getenv('SITE_URL') ?? 'http://localhost';
+$siteUrl = 'https://agre.page.gd/custom';
 ?>
 <!DOCTYPE html>
 <html lang="fr">

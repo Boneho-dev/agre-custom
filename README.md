@@ -1,38 +1,32 @@
-#  AGRE Custom - Luxury Kids E-commerce
+# AGRE Custom
 
-> **Démo Live :** [https://agre-custom-production.up.railway.app](https://agre-custom-production.up.railway.app)
+Live : https://agre.page.gd/custom/
 
-**AGRE Custom** est une plateforme e-commerce de prestige dédiée à la mode enfantine. Ce projet démontre une maîtrise de l'architecture Fullstack couplée à une optimisation par Intelligence Artificielle.
+## Présentation
 
----
+AGRE Custom est une plateforme e-commerce dédiée à la mode enfantine de luxe. Ce projet valide une architecture fullstack PHP/MySQL.
 
-##  AI-Enhanced Workflow (Expertise IA)
-Ce projet n'a pas seulement été codé, il a été **optimisé par IA**. J'utilise l'IA comme un levier de performance pour :
-* **Refactoring Intelligent :** Optimisation des structures de boucles et de la gestion des sessions PHP.
-* **Sécurité Avancée :** Audit de code assisté par IA pour prévenir les injections SQL et failles XSS.
-* **Productivité :** Accélération du cycle de développement via la génération de composants Tailwind complexes.
+## Optimisation IA
 
----
+Le développement intègre un workflow assisté par IA pour le refactoring du code, l'audit de sécurité (prévention SQLi/XSS) et la migration des schémas de base de données.
 
-## 🛠 Stack Technique
+## Stack Technique
 
-| Couche | Technologie |
-| :--- | :--- |
-| **Backend** | PHP 8.2+ (Architecture modulaire) |
-| **Database** | MySQL 8.0 (Requêtes préparées PDO) |
-| **Frontend** | TailwindCSS 3.4 (Design System Custom) |
-| **Déploiement** | **Railway (PaaS)** avec Pipeline CI/CD |
-| **Workflow** | GitHub Actions & AI Code Review |
+- **Backend** : PHP 8.2 — Architecture modulaire
+- **Base de données** : MySQL — Requêtes préparées PDO
+- **Frontend** : TailwindCSS 3.4
+- **Hébergement** : InfinityFree
+- **Déploiement** : Transfert sécurisé via SFTP
 
----
+## Architecture
 
-## 📁 Architecture du Projet
-```text
-agre-custom/
-├──  index.php          # Hub dynamique & Catalogue
-├──  admin_orders.php   # Dashboard de gestion propriétaire
-├──  includes/          # Logique métier & Connexion DB
-└──  assets/            # Design System (Tailwind/JS)
+| Fichier | Rôle |
+|---|---|
+| `index.php` | Catalogue et hub dynamique |
+| `pages/dashboard.php` | Gestion utilisateur et statistiques |
+| `config/db.php` | Connexion PDO sécurisée |
 
-Développeur
-Ange-Kevin Agre Développeur Fullstack & Expert en Intégration IA
+## Auteur
+
+NIONDJUI BONEHO ANGE-KEVIN AGRE
+Fondateur d'Agre Agency — Etudiant à l'UCO Angers
